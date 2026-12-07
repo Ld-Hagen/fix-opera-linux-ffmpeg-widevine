@@ -5,6 +5,8 @@ Operation = Install
 Operation = Upgrade
 Type = Package
 Target = opera
+Target = opera-*
+Target = !opera-ffmpeg-codecs
 
 [Action]
 Description = Fix video playback in Opera browser
