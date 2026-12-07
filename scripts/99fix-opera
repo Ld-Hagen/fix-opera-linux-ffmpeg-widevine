@@ -1,7 +1,7 @@
-DPkg::Pre-Invoke {
-  "stat -c %Z $(readlink -f $(command -v opera)) > /tmp/opera.timestamp  2> /dev/null || echo 0 > /tmp/opera.timestamp";
+DPkg::Pre-Install-Pkgs {
+    "grep -E '/opera(-[^/]*)?_' >/dev/null && touch /run/fix-opera.trigger || true";
 };
 
 DPkg::Post-Invoke {
-  "NEW_OPERA=`stat -c %Z $(readlink -f $(command -v opera))` || exit 0; OLD_OPERA=`cat /tmp/opera.timestamp` || exit 0; if [ x$NEW_OPERA != x$OLD_OPERA ]; then /root/.scripts/fix-opera.sh; fi; rm -f /tmp/opera.timestamp";
+    "if [ -f /run/fix-opera.trigger ]; then rm -f /run/fix-opera.trigger; /root/.scripts/fix-opera.sh; fi";
 };
