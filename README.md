@@ -26,7 +26,7 @@
 
 2. Go to the repo root folder
 
-    ```cd ./fix-opera-linux-ffmpeg-widevine```
+    ```cd ./fix-opera-linux-ffmpeg```
 
 3. Give execute permissions to the script file
 
