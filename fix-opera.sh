@@ -27,7 +27,7 @@ printf "Path detected: $OPERA_FOLDER\n"
 readonly TEMP_FOLDER='/tmp/opera_fix/'
 readonly FILE_NAME='libffmpeg.so'
 readonly ZIP_FILE='/tmp/opera_ffmpeg.zip'
-readonly FFMPEG_URL='https://api.github.com/repos/Ld-Hagen/fix-opera-linux-ffmpeg-widevine/releases'
+readonly FFMPEG_URL='https://api.github.com/repos/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases'
 
 # --- DOWNLOAD PHASE ---
 printf '\nGetting latest ffmpeg URL ...\n'
